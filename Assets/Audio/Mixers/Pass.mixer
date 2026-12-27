@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!241 &24100000
+AudioMixerController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "Pass"
+  m_OutputGroup: {fileID: 0}
+  m_MasterGroup: {fileID: 24300000}
+  m_Snapshots:
+  - {fileID: 24500000}
+  m_StartSnapshot: {fileID: 24500000}
+  m_SuspendThreshold: -80
+  m_EnableSuspend: 1
+  m_UpdateMode: 0
+  m_ExposedParameters:
+  - guid: 2e7dcfe8447c13e22d841cb846043ea2
+    name: "MasterLevel"
+  - guid: 343f9be7e7f5c3c552bae6b7b6f05a85
+    name: "MusicLevel"
+  - guid: bfd014c8fe0eb8c6950eadd89096ef86
+    name: "EffectsLevel"
+  m_AudioMixerGroupViews:
+  - guids:
+    - 4ac6810e542011a03ebe431e39ecf460
+    - 5bb0c0abced9dc3136f64cbb4d9e22f1
+    - 7a61b56e52a67794cdb0a1be56aa9e54
+    name: "View"
+  m_CurrentViewIndex: 0
+  m_TargetSnapshot: {fileID: 24500000}
+--- !u!243 &24300000
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "Master"
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 4ac6810e542011a03ebe431e39ecf460
+  m_Children:
+  - {fileID: 24300001}
+  - {fileID: 24300002}
+  m_Volume: 2e7dcfe8447c13e22d841cb846043ea2
+  m_Pitch: 347dd95a3e7c0a703384262a40043530
+  m_Send: 337dd7c7417c0f2932842497430439e9
+  m_Effects:
+  - {fileID: 24400000}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!244 &24400000
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 217dbb71337bf91f40843aa1350423df
+  m_EffectName: "Attenuation"
+  m_MixLevel: 2f2d10b80865772601111d88e1e214e6
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!243 &24300001
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "Music"
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 5bb0c0abced9dc3136f64cbb4d9e22f1
+  m_Children: []
+  m_Volume: 343f9be7e7f5c3c552bae6b7b6f05a85
+  m_Pitch: 323f98c1e1f5ba5350bae391b0f05113
+  m_Send: 2f3f9408e2f5bbe64dbaded8b1f052a6
+  m_Effects:
+  - {fileID: 24400001}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!244 &24400001
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 253f844af4f5d83c63bb017ac3f06efc
+  m_EffectName: "Attenuation"
+  m_MixLevel: a7dc7a3b3f57a06d1b4e4c0bbeb3602d
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!243 &24300002
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "Effects"
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 7a61b56e52a67794cdb0a1be56aa9e54
+  m_Children: []
+  m_Volume: bfd014c8fe0eb8c6950eadd89096ef86
+  m_Pitch: c5d01e3a000ebbec9b0eb74a9296f2ac
+  m_Send: c4d01ca7030ec0a59a0eb5b79596f765
+  m_Effects:
+  - {fileID: 24400002}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!244 &24400002
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: b2d000510d0ed063a80ecbc19f970723
+  m_EffectName: "Attenuation"
+  m_MixLevel: 891b7c98f559cceaa3b0e4a8680dbfaa
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!245 &24500000
+AudioMixerSnapshotController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "Default"
+  m_AudioMixer: {fileID: 24100000}
+  m_SnapshotID: fdd21b35f6f4008f6bfc3e45e1ab724f
+  m_FloatValues:
+    2e7dcfe8447c13e22d841cb846043ea2: 0
+    343f9be7e7f5c3c552bae6b7b6f05a85: 0
+    bfd014c8fe0eb8c6950eadd89096ef86: 0
+  m_TransitionOverrides: {}
